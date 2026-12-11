@@ -1,0 +1,40 @@
+{
+  "realfluids.config.title": "Advanced Realistic Fluid Physics",
+  "realfluids.config.status": "Shaders: %s · Wave mesh: %s · Water cells: %s · Lava cells: %s",
+
+  "realfluids.option.preset": "Preset",
+  "realfluids.option.preset.tooltip": "Performance, Balanced or Quality. Changing any visual setting switches to Custom.",
+  "realfluids.preset.performance": "Performance",
+  "realfluids.preset.balanced": "Balanced",
+  "realfluids.preset.quality": "Quality",
+  "realfluids.preset.custom": "Custom",
+
+  "realfluids.option.advanced": "Advanced Simulation",
+  "realfluids.option.advanced.tooltip": "Ripples drift with currents, rain disturbs open water, waterfalls churn their pools and throw mist.",
+
+  "realfluids.option.water_quality": "Water Physics",
+  "realfluids.option.water_quality.tooltip": "How often water waves update and how many chunk sections may rebuild each time. Off disables water waves.",
+  "realfluids.option.lava_quality": "Lava Physics",
+  "realfluids.option.lava_quality.tooltip": "Same as Water Physics, for the slower, heavier lava simulation.",
+  "realfluids.quality.off": "Off",
+  "realfluids.quality.low": "Low",
+  "realfluids.quality.medium": "Medium",
+  "realfluids.quality.high": "High",
+
+  "realfluids.option.wave_intensity": "Wave Intensity",
+  "realfluids.option.wave_intensity.tooltip": "Scales wave height and how strongly entities, rain and waterfalls disturb the surface.",
+  "realfluids.option.sim_distance": "Simulation Distance",
+  "realfluids.option.sim_distance.tooltip": "Radius around you that is simulated. Lower is much cheaper.",
+
+  "realfluids.option.flow_speed": "Fluid Flow Speed",
+  "realfluids.option.flow_speed.tooltip": "How fast water and lava spread in the world. Needs the mod on the server (single player counts).",
+  "realfluids.option.lava_viscosity": "Lava Viscosity",
+  "realfluids.option.lava_viscosity.tooltip": "Extra slowness for lava spreading. 1.00x is vanilla.",
+
+  "realfluids.option.particle_density": "Particle Density",
+  "realfluids.option.particle_density.tooltip": "Splashes, waterfall mist, embers and steam. 0% turns them off.",
+  "realfluids.option.shader_integration": "Shader Integration",
+  "realfluids.option.shader_integration.tooltip": "When an Iris shader pack is active, scale our waves down so they don't stack with the pack's own wave animation.",
+  "realfluids.option.lava_colors": "Lava Cooling Colours",
+  "realfluids.option.lava_colors.tooltip": "Darkens thin spreading lava and lava touching water into a cooling crust."
+}

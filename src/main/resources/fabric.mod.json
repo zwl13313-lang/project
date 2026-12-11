@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "realfluids",
+  "version": "${version}",
+  "name": "Advanced Realistic Fluid Physics",
+  "description": "Simulated water and lava surfaces: ripples, wakes, waterfall churn, viscous lava, cooling crust colours, embers and steam. Works with Sodium and Iris shader packs.",
+  "authors": ["RealFluids contributors"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.realfluids.RealFluids"],
+    "client": ["dev.realfluids.client.RealFluidsClient"],
+    "modmenu": ["dev.realfluids.compat.ModMenuIntegration"]
+  },
+  "mixins": ["realfluids.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*",
+    "iris": "*",
+    "modmenu": "*"
+  }
+}
